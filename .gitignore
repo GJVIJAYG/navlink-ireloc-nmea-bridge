@@ -1,0 +1,7 @@
+*.ipa
+*.mobileprovision
+*.dylib
+*.dSYM/
+DerivedData/
+build/
+.DS_Store
